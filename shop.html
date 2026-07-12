@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المتجر - Digital Systems World</title>
+  <meta name="description" content="تصفح باقاتنا التسويقية المتكاملة واختر الباقة المناسبة لأسعار تنافسية.">
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="المتجر - Digital Systems World">
+  <meta property="og:description" content="متجر الباقات - Digital Systems World">
+  <meta property="og:image" content="images/dsw-banner.png">
+  <meta property="og:url" content="https://digitalsystemsworld.com/shop.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="المتجر - Digital Systems World">
+  <meta name="twitter:description" content="متجر الباقات - Digital Systems World">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Jost:wght@700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap RTL -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <!-- Shop Styles -->
+  <link rel="stylesheet" href="css/shop.css">
+  <!-- Tilt -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <!-- EmailJS - استبدل "YOUR_USER_ID" بمفتاحك العام من emailjs.com -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>(function(){emailjs.init("YOUR_USER_ID");})();</script>
+</head>
+<body>
+
+  <!-- Background Effects -->
+  <div class="digital-grid"></div>
+  <div class="aurora"></div>
+  <div class="glow-lines">
+    <div class="glow-line"></div>
+    <div class="glow-line"></div>
+    <div class="glow-line"></div>
+  </div>
+  <div class="world-map-bg"></div>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="loader-logo">
+      <img src="images/dsw-logo-square.jpg" alt="DSW">
+      <div class="loader-ring"></div>
+    </div>
+    <div class="loader-progress"><div class="loader-progress-bar"></div></div>
+    <div class="loader-text">جاري التحميل...</div>
+  </div>
+
+  <!-- ====== HEADER ====== -->
+  <header class="site-header">
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/dsw-logo.png" alt="DSW" class="nav-logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">عن الشركة</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">خدماتنا</a></li>
+            <li class="nav-item"><a class="nav-link" href="portfolio.html">أعمالنا</a></li>
+            <li class="nav-item"><a class="nav-link active" href="shop.html">المتجر</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+          </ul>
+          <div class="navbar-actions">
+            <button class="theme-toggle" title="الوضع الليلي" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+            <a href="#" class="navbar-cart-btn cart-toggle" title="سلة الشراء">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count d-none">0</span>
+            </a>
+            <a href="contact.html" class="header-cta">تواصل معنا <i class="fas fa-arrow-left"></i></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+<!-- ====== SHOP HERO ====== -->
+<section class="shop-hero">
+  <div class="hero-particles"></div>
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7 text-center text-lg-end" data-aos="fade-up">
+        <img src="images/dsw-logo-square.jpg" alt="DSW" class="shop-hero-logo">
+        <h1>باقاتنا التسويقية</h1>
+        <p class="hero-subtitle">اختر الباقة المناسبة لتنمية أعمالك في العالم الرقمي</p>
+      </div>
+      <div class="col-lg-5 d-none d-lg-block" data-aos="fade-left">
+        <div class="shop-hero-stats">
+          <div class="shop-hero-stat-item">
+            <div class="shop-hero-stat-icon">🏆</div>
+            <div class="shop-hero-stat-text">
+              <div class="shop-hero-stat-title">أفضل الأسعار</div>
+              <div class="shop-hero-stat-sub">خصومات تصل إلى 30%</div>
+            </div>
+          </div>
+          <div class="shop-hero-stat-item">
+            <div class="shop-hero-stat-icon">⚡</div>
+            <div class="shop-hero-stat-text">
+              <div class="shop-hero-stat-title">نتائج مضمونة</div>
+              <div class="shop-hero-stat-sub">فريق متخصص في التسويق الرقمي</div>
+            </div>
+          </div>
+          <div class="shop-hero-stat-item">
+            <div class="shop-hero-stat-icon">💬</div>
+            <div class="shop-hero-stat-text">
+              <div class="shop-hero-stat-title">دعم فني 24/7</div>
+              <div class="shop-hero-stat-sub">فريق دعم متاح على مدار الساعة</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== SHOP SECTION ====== -->
+<section class="shop-section">
+  <div class="container">
+    <!-- Search -->
+    <div class="row align-items-center mb-4" data-aos="fade-up">
+      <div class="col-md-6">
+        <div class="shop-search">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" class="form-control" id="shop-search-input" placeholder="ابحث عن باقة...">
+        </div>
+      </div>
+      <div class="col-md-3 text-md-start mt-3 mt-md-0">
+        <select id="sort-select" class="form-select sort-select">
+          <option value="featured">الأكثر طلباً</option>
+          <option value="price-asc">السعر: الأقل أولاً</option>
+          <option value="price-desc">السعر: الأعلى أولاً</option>
+        </select>
+      </div>
+      <div class="col-md-3 text-md-start mt-3 mt-md-0">
+        <p class="mb-0 products-count-text"><i class="fas fa-box"></i> <span id="products-count">0</span> منتج</p>
+      </div>
+    </div>
+    <!-- Filter -->
+    <div class="category-tabs-wrapper" data-aos="fade-up">
+      <div id="shop-filter" class="category-tabs-scroll"></div>
+    </div>
+    <!-- Products Grid -->
+    <div id="products-grid" class="row g-4"></div>
+    <!-- Compare Bar -->
+    <div id="compare-bar" class="compare-bar" style="display:none;">
+      <span><i class="fas fa-scale-balanced"></i> <span class="compare-count">0</span> منتجات للمقارنة</span>
+      <div class="compare-bar-actions">
+        <button class="btn btn-sm btn-primary-custom" id="btn-compare"><i class="fas fa-chart-bar"></i> قارن</button>
+        <button class="btn btn-sm btn-outline-danger" id="btn-clear-compare"><i class="fas fa-times"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CART SIDEBAR ====== -->
+<div id="cart-overlay" class="cart-overlay"></div>
+<div id="cart-sidebar" class="cart-sidebar">
+  <div class="cart-header">
+    <h3><i class="fas fa-shopping-cart"></i> سلة الشراء <span class="cart-count-badge" id="cart-count-header">0</span></h3>
+    <button class="cart-close"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cart-items-list">
+    <div id="cart-empty" class="cart-empty">
+      <i class="fas fa-shopping-bag"></i>
+      <p>السلة فارغة</p>
+      <span class="cart-empty-hint">أضف بعض المنتجات لتبدأ</span>
+    </div>
+  </div>
+  <div id="cart-footer" class="cart-footer" style="display:none;">
+    <div class="cart-total">
+      <span>الإجمالي</span>
+      <span class="total-price" id="cart-total-price">0</span>
+      <span class="cart-currency">ج.م</span>
+    </div>
+    <button class="btn-checkout" id="btn-checkout">
+      <i class="fas fa-arrow-left"></i> إتمام الشراء
+    </button>
+  </div>
+</div>
+
+<!-- ====== CHECKOUT MODAL ====== -->
+<div id="checkout-modal" class="checkout-modal">
+  <div id="checkout-overlay" class="checkout-overlay"></div>
+  <div class="checkout-content">
+    <div class="checkout-close-wrap">
+      <button id="checkout-close" class="checkout-close-btn"><i class="fas fa-times"></i></button>
+    </div>
+    <!-- Form -->
+    <form id="checkout-form">
+      <h3><i class="fas fa-file-invoice"></i> إتمام الطلب</h3>
+      <div class="checkout-summary">
+        <h5><i class="fas fa-receipt"></i> ملخص الطلب</h5>
+        <div id="checkout-summary-items"></div>
+        <div class="summary-row"><span>المجموع الفرعي</span><span><span id="checkout-subtotal">0</span> ج.م</span></div>
+        <div class="summary-row" id="discount-row" style="display:none;color:var(--accent);">
+          <span>الخصم</span><span>- <span id="checkout-discount">0</span> ج.م</span>
+        </div>
+        <div class="summary-row" id="vat-row" style="display:none;">
+          <span>ضريبة القيمة المضافة (14%)</span><span>+ <span id="checkout-vat">0</span> ج.م</span>
+        </div>
+        <div class="summary-total">
+          <span>الإجمالي النهائي</span>
+          <span><span id="checkout-total-price">0</span> ج.م</span>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="form-group">
+            <label class="form-label">الاسم كامل <span class="required-mark">*</span></label>
+            <input type="text" class="form-control" id="client-name" required placeholder="أدخل اسمك الكامل">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="form-group">
+            <label class="form-label">اسم الشركة</label>
+            <input type="text" class="form-control" id="client-company" placeholder="اسم شركتك (اختياري)">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="form-group">
+            <label class="form-label">رقم الهاتف <span class="required-mark">*</span></label>
+            <input type="tel" class="form-control" id="client-phone" required placeholder="01xxxxxxxxx">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="form-group">
+            <label class="form-label">البريد الإلكتروني</label>
+            <input type="email" class="form-control" id="client-email" placeholder="example@domain.com">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="form-group">
+            <label class="form-label">الدولة <span class="required-mark">*</span></label>
+            <input type="text" class="form-control" id="client-country" required placeholder="مصر" value="مصر">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="form-group">
+            <label class="form-label">المدينة <span class="required-mark">*</span></label>
+            <input type="text" class="form-control" id="client-city" required placeholder="القاهرة">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="form-group">
+            <label class="form-label">العنوان <span class="required-mark">*</span></label>
+            <input type="text" class="form-control" id="client-address" required placeholder="الشارع - المبنى">
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="form-group">
+            <label class="form-label">كود الخصم</label>
+            <div class="discount-input-group">
+              <input type="text" class="form-control" id="discount-code" placeholder="أدخل الكود">
+              <button type="button" class="btn btn-primary-custom btn-discount-apply" id="btn-apply-discount">تطبيق</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="form-group">
+            <label class="form-label">ملاحظات إضافية</label>
+            <textarea class="form-control" id="client-notes" rows="1" placeholder="أي ملاحظات"></textarea>
+          </div>
+        </div>
+      </div>
+      <button type="submit" class="btn-place-order" id="btn-place-order">
+        <i class="fas fa-credit-card"></i> تأكيد الطلب
+      </button>
+    </form>
+    <!-- Success -->
+    <div id="checkout-success" class="success-screen">
+      <div class="check-icon"><i class="fas fa-check"></i></div>
+      <h3>تم استلام طلبك!</h3>
+      <p>رقم الطلب: <strong class="order-number" id="order-number-display"></strong></p>
+      <p class="success-subtext">سيتم التواصل معك في أقرب وقت ممكن لتأكيد الطلب عبر الواتساب.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ====== FOOTER (District1 style) ====== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-widget">
+              <img src="images/dsw-banner.png" alt="DSW" class="footer-logo">
+              <p class="footer-about">نحن خبراء التسويق الرقمي وبناء الحملات الإعلانية الفعّالة. نساعدك على الوصول إلى جمهورك المستهدف بأقل تكلفة وأعلى عائد.</p>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <div class="footer-widget">
+              <h4 class="footer-title">روابط سريعة</h4>
+              <ul class="footer-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن الشركة</a></li>
+                <li><a href="services.html">خدماتنا</a></li>
+                <li><a href="portfolio.html">أعمالنا</a></li>
+                <li><a href="shop.html">المتجر</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="footer-widget">
+              <h4 class="footer-title">خدماتنا</h4>
+              <ul class="footer-links">
+                <li><a href="services.html">Branding & Creative Content</a></li>
+                <li><a href="services.html">Digital Marketing & Analytics</a></li>
+                <li><a href="services.html">إدارة الحملات الإعلانية</a></li>
+                <li><a href="services.html">تطوير المواقع</a></li>
+                <li><a href="services.html">استضافة وبريد إلكتروني</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="footer-widget">
+              <h4 class="footer-title">معلومات الاتصال</h4>
+              <ul class="footer-contact">
+                <li><i class="fas fa-envelope"></i> <a href="mailto:Info@DigitalSystemsWorld.com">Info@DigitalSystemsWorld.com</a></li>
+                <li><i class="fas fa-phone-alt"></i> <a href="tel:+201555545531">01555545531</a></li>
+                <li><i class="fas fa-map-marker-alt"></i> مصر - القاهرة</li>
+              </ul>
+              <div class="footer-social">
+                <a href="https://www.facebook.com/Digital.Systems.World" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/Digital.Systems.ADS" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/201555545531" target="_blank"><i class="fab fa-whatsapp"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-end">
+            <p>&copy; 2026 <strong>Digital Systems World</strong> - جميع الحقوق محفوظة</p>
+          </div>
+          <div class="col-md-6 text-center text-md-start">
+            <div class="footer-bottom-links justify-content-center justify-content-md-start">
+              <a href="#">سياسة الخصوصية</a>
+              <a href="#">سياسة الاسترجاع</a>
+              <a href="#">الشروط والأحكام</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<!-- SCROLL TOP -->
+<button id="scrollTopBtn" class="scroll-top-btn"><i class="fas fa-arrow-up"></i></button>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/201555545531" target="_blank" class="whatsapp-float" title="تواصل عبر واتساب" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Toast Container -->
+<div class="toast-container"></div>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true, easing: 'ease-out-cubic' });
+  </script>
+</body>
+</html>
