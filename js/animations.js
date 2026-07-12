@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
       e.preventDefault();
       var target = this.href;
       var tl = gsap.timeline({ onComplete: function() { window.location.href = target; } });
-      tl.to('#page-transition', { scaleY: 1, transformOrigin: 'bottom', duration: 0.25, ease: 'power3.in' });
+      tl.to('#page-transition', { scaleY: 1, transformOrigin: 'bottom', duration: 0.4, ease: 'power3.inOut' });
     });
   });
 });
@@ -22,17 +22,18 @@ trans.id = 'page-transition';
 trans.style.cssText = 'position:fixed;inset:0;z-index:99998;background:var(--gradient-primary);transform:scaleY(0);transform-origin:top;pointer-events:none;';
 document.body.appendChild(trans);
 
-// ====== LOADING SCREEN REVEAL ======
+// ====== LOADING SCREEN REVEAL (2-Second Premium Entrance) ======
 window.addEventListener('load', function() {
   var preloader = document.getElementById('preloader');
   if (!preloader) return;
-  // Speeding up the preloader dramatically!
-  var tl = gsap.timeline({ delay: 0.05 });
-  tl.to('.loader-progress-bar', { width: '100%', duration: 0.15, ease: 'power2.out' })
-    .to(preloader, { opacity: 0, duration: 0.3, ease: 'power2.out', onComplete: function() {
+  
+  var tl = gsap.timeline();
+  // Fill progress bar smoothly over 1.6 seconds, then fade out preloader over 0.4 seconds (Total 2.0s duration)
+  tl.to('.loader-progress-bar', { width: '100%', duration: 1.6, ease: 'power1.inOut' })
+    .to(preloader, { opacity: 0, duration: 0.4, ease: 'power2.out', onComplete: function() {
       preloader.classList.add('hide');
     }})
-    .from('.site-header', { y: -40, opacity: 0, duration: 0.5, ease: 'power3.out', clearProps: 'all' }, '-=0.15')
+    .from('.site-header', { y: -40, opacity: 0, duration: 0.5, ease: 'power3.out', clearProps: 'all' }, '-=0.1')
     .from('.hero-title', { y: 40, opacity: 0, duration: 0.5, ease: 'power3.out' }, '-=0.3')
     .from('.hero-desc', { y: 30, opacity: 0, duration: 0.4, ease: 'power2.out' }, '-=0.25')
     .from('.hero-actions > *', { y: 20, opacity: 0, duration: 0.4, stagger: 0.08, ease: 'back.out(1.5)' }, '-=0.2')

@@ -168,7 +168,7 @@
   letter-spacing: -0.5px;
 }
 
-.navbar-brand img, .nav-logo { height: 44px; transition: var(--transition); }
+.navbar-brand img, .nav-logo { height: 56px; transition: var(--transition); }
 
 .navbar-brand span {
   color: var(--primary-light);
@@ -810,7 +810,7 @@
 
 .footer-top { padding: 70px 0 35px; }
 
-.footer-logo { max-width: 160px; margin-bottom: 18px; }
+.footer-logo { max-width: 220px; margin-bottom: 18px; }
 .footer-about { font-size: 14px; line-height: 1.8; color: rgba(255,255,255,0.6); }
 
 .footer-title {

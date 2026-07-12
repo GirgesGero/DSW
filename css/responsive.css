@@ -15,6 +15,9 @@
     margin: 0;
     box-shadow: var(--nav-shadow);
   }
+  .navbar-brand img, .nav-logo {
+    height: 44px;
+  }
   #banner {
     padding-top: 140px;
     height: auto;
